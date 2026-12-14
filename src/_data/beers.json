@@ -184,6 +184,14 @@
     }
   },
   {
+    "brand": "TOURTEL",
+    "description": "Bière Twist sans alcool au jus de citron bouteilles",
+    "ean": "3080216055275",
+    "nutritionalInfo": {
+      "sucres": 4.7
+    }
+  },
+  {
     "brand": "TOURTEL TWIST",
     "description": "Boisson aromatisée à base de bière et au jus de mangue passion 0%",
     "ean": "3080216052403",
