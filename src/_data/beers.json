@@ -1,8 +1,8 @@
 [
   {
     "brand": "1664",
-    "description": "Bière blonde sans alcool 0,0% bouteilles",
-    "ean": "3080216055442",
+    "description": "Bière blonde sans alcool bouteilles",
+    "ean": "3080216055725",
     "nutritionalInfo": {
       "sucres": 0
     }
@@ -17,16 +17,16 @@
   },
   {
     "brand": "TOURTEL TWIST",
-    "description": "Boisson aromatisée à base de bière sans alcool et au jus de framboise sans sucres ajoutés 0.0%",
-    "ean": "3080216064741",
+    "description": "Boisson aromatisée à base de bière sans alcool et au jus de citron sans sucres ajoutés 0.0%",
+    "ean": "3080216064703",
     "nutritionalInfo": {
       "sucres": 0.5
     }
   },
   {
     "brand": "TOURTEL TWIST",
-    "description": "Boisson aromatisée à base de bière sans alcool et au jus de citron sans sucres ajoutés 0.0%",
-    "ean": "3080216064703",
+    "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de framboise sans sucres ajoutés boîte",
+    "ean": "3080216065380",
     "nutritionalInfo": {
       "sucres": 0.5
     }
@@ -104,17 +104,17 @@
     }
   },
   {
-    "brand": "TOURTEL TWIST",
-    "description": "Bière sans alcool 0.0% aromatisée pêche blanche et thé vert",
-    "ean": "3080216059891",
+    "brand": "MARTENS",
+    "description": "Bière non-alcoholisée 0,0%",
+    "ean": "5411616008871",
     "nutritionalInfo": {
       "sucres": 3.5
     }
   },
   {
-    "brand": "MARTENS",
-    "description": "Bière non-alcoholisée 0,0%",
-    "ean": "5411616008871",
+    "brand": "TOURTEL TWIST",
+    "description": "Bière sans alcool 0.0% aromatisée pêche blanche et thé vert",
+    "ean": "3080216059891",
     "nutritionalInfo": {
       "sucres": 3.5
     }
@@ -192,9 +192,9 @@
     }
   },
   {
-    "brand": "TOURTEL TWIST",
-    "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de pêche",
-    "ean": "3080216049267",
+    "brand": "TOURTEL",
+    "description": "Bière Twist sans alcool au jus de citron bouteilles",
+    "ean": "3080216055275",
     "nutritionalInfo": {
       "sucres": 4.7
     }
@@ -209,34 +209,26 @@
   },
   {
     "brand": "TOURTEL TWIST",
+    "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de pêche",
+    "ean": "3080216049267",
+    "nutritionalInfo": {
+      "sucres": 4.7
+    }
+  },
+  {
+    "brand": "TOURTEL TWIST",
+    "description": "Bière sans alcool 0.0% aromatisée au jus de citron",
+    "ean": "3080216058405",
+    "nutritionalInfo": {
+      "sucres": 4.7
+    }
+  },
+  {
+    "brand": "TOURTEL TWIST",
     "description": "Boisson aromatisé à base de bière et pêche 0.0%",
     "ean": "3080216049250",
     "nutritionalInfo": {
       "sucres": 4.7
-    }
-  },
-  {
-    "brand": "TOURTEL",
-    "description": "Bière Twist sans alcool au jus de citron bouteilles",
-    "ean": "3080216055275",
-    "nutritionalInfo": {
-      "sucres": 4.7
-    }
-  },
-  {
-    "brand": "TOURTEL TWIST",
-    "description": "Bière sans alcool 0.0% aromatisée au jus de citron boîtes",
-    "ean": "3080216058412",
-    "nutritionalInfo": {
-      "sucres": 4.7
-    }
-  },
-  {
-    "brand": "TOURTEL TWIST",
-    "description": "Bière sans alcool 0.0% aromatisée au jus d'ananas",
-    "ean": "3080216054766",
-    "nutritionalInfo": {
-      "sucres": 4.8
     }
   },
   {
@@ -251,14 +243,6 @@
     "brand": "TOURTEL TWIST",
     "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus d'agrume",
     "ean": "3080216055398",
-    "nutritionalInfo": {
-      "sucres": 4.8
-    }
-  },
-  {
-    "brand": "TOURTEL TWIST",
-    "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de pastèque et notes de melon",
-    "ean": "3080216059815",
     "nutritionalInfo": {
       "sucres": 4.8
     }
@@ -281,8 +265,40 @@
   },
   {
     "brand": "TOURTEL TWIST",
+    "description": "Bière sans alcool 0.0% aromatisée au jus d'ananas",
+    "ean": "3080216054766",
+    "nutritionalInfo": {
+      "sucres": 4.8
+    }
+  },
+  {
+    "brand": "TOURTEL TWIST",
+    "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de pastèque et notes de melon",
+    "ean": "3080216059815",
+    "nutritionalInfo": {
+      "sucres": 4.8
+    }
+  },
+  {
+    "brand": "TOURTEL",
+    "description": "Bière Twist sans alcool 0.0% aromatisée framboise boîtes",
+    "ean": "3080216058467",
+    "nutritionalInfo": {
+      "sucres": 4.9
+    }
+  },
+  {
+    "brand": "TOURTEL TWIST",
     "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de framboise",
     "ean": "3080216055367",
+    "nutritionalInfo": {
+      "sucres": 4.9
+    }
+  },
+  {
+    "brand": "TOURTEL TWIST",
+    "description": "Boisson aromatisé à base de bière et au jus de fraise et notes de rhubarbe 0.0%",
+    "ean": "3080216056296",
     "nutritionalInfo": {
       "sucres": 4.9
     }
@@ -297,34 +313,10 @@
   },
   {
     "brand": "TOURTEL TWIST",
-    "description": "Boisson aromatisé à base de bière et au jus de fraise et notes de rhubarbe 0.0%",
-    "ean": "3080216056296",
-    "nutritionalInfo": {
-      "sucres": 4.9
-    }
-  },
-  {
-    "brand": "TOURTEL",
-    "description": "Bière Twist sans alcool 0.0% aromatisée framboise boîtes",
-    "ean": "3080216058467",
-    "nutritionalInfo": {
-      "sucres": 4.9
-    }
-  },
-  {
-    "brand": "TOURTEL TWIST",
     "description": "Bière sans alcool 0.0% aromatisée jus de citron",
     "ean": "3080216060361",
     "nutritionalInfo": {
       "sucres": 5
-    }
-  },
-  {
-    "brand": "TOURTEL TWIST",
-    "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de mûre et notes de myrtille",
-    "ean": "3080216054803",
-    "nutritionalInfo": {
-      "sucres": 5.1
     }
   },
   {
@@ -339,6 +331,22 @@
     "brand": "TOURTEL TWIST",
     "description": "Bière sans alcool 0,0% aromatisée à la cerise griotte bouteilles",
     "ean": "3080216050232",
+    "nutritionalInfo": {
+      "sucres": 5.1
+    }
+  },
+  {
+    "brand": "TOURTEL TWIST",
+    "description": "Boisson aromatisée 0.0% à base de bière sans alcool et au jus de mûre et notes de myrtille",
+    "ean": "3080216054803",
+    "nutritionalInfo": {
+      "sucres": 5.1
+    }
+  },
+  {
+    "brand": "TOURTEL TWIST",
+    "description": "Bière sans alcool 0.0% aromatisée citron- citron vert bio bouteilles",
+    "ean": "3080216056975",
     "nutritionalInfo": {
       "sucres": 5.1
     }
@@ -400,14 +408,6 @@
     }
   },
   {
-    "brand": "STERLING",
-    "description": "Panaché aromatisé grenadine moins de 0,5% pack bouteilles",
-    "ean": "3596710481026",
-    "nutritionalInfo": {
-      "sucres": 7.1
-    }
-  },
-  {
     "brand": "LICORNE",
     "description": "Panaché 1% pack bouteilles",
     "ean": "3244850006622",
@@ -416,9 +416,33 @@
     }
   },
   {
+    "brand": "STERLING",
+    "description": "Panaché aromatisé grenadine moins de 0,5% pack bouteilles",
+    "ean": "3596710481026",
+    "nutritionalInfo": {
+      "sucres": 7.1
+    }
+  },
+  {
+    "brand": "BUNDABERG",
+    "description": "Ginger Beer sans alcool",
+    "ean": "3505620897698",
+    "nutritionalInfo": {
+      "sucres": 10.8
+    }
+  },
+  {
     "brand": "SCHWEPPES",
     "description": "Sélection boisson gazeuse ginger beer et chili",
     "ean": "8435185973238",
+    "nutritionalInfo": {
+      "sucres": 11.1
+    }
+  },
+  {
+    "brand": "SCHWEPPES",
+    "description": "Boisson pour cocktail premium mixer ginger beer bouteilles",
+    "ean": "3124480192103",
     "nutritionalInfo": {
       "sucres": 11.1
     }
@@ -432,19 +456,27 @@
     }
   },
   {
-    "brand": "ABBAYE DE LEFFE",
-    "description": "Bière blonde sans alcool 0,0% bouteilles",
-    "ean": "5410228267171",
+    "brand": "LA PARISIENNE",
+    "description": "Bière blonde sans alcool 0,0% bio bouteille",
+    "ean": "3760039241283",
     "nutritionalInfo": {
-      "sucres": 3.9
+      "sucres": 6
     }
   },
   {
-    "brand": "CHOUFFE",
-    "description": "Bière belge blonde sans alcool",
-    "ean": "5410769804255",
+    "brand": "ABBAYE DE LEFFE",
+    "description": "Bière blonde sans alcool 0.0% bouteilles",
+    "ean": "5410228267447",
     "nutritionalInfo": {
-      "sucres": 1.2
+      "sucres": 1.1
+    }
+  },
+  {
+    "brand": "LA CHOUFFE",
+    "description": "Bière blonde belge sans alcool pack bouteilles",
+    "ean": "5410769802138",
+    "nutritionalInfo": {
+      "sucres": 2.3
     }
   },
   {
@@ -456,14 +488,6 @@
     }
   },
   {
-    "brand": "LICORNE",
-    "description": "Bière black sans alcool 0% bouteilles",
-    "ean": "3244850006059",
-    "nutritionalInfo": {
-      "sucres": null
-    }
-  },
-  {
     "brand": "BRASSEURS SAVOYARDS",
     "description": "Bières dégustations bio 0%",
     "ean": "3760009532304",
@@ -472,11 +496,107 @@
     }
   },
   {
+    "brand": "CELTA",
+    "description": "Bière brune sans alcool",
+    "ean": "3261570000624",
+    "nutritionalInfo": {
+      "sucres": 1.43
+    }
+  },
+  {
+    "brand": "CHOUFFE",
+    "description": "Bière belge blonde sans alcool",
+    "ean": "5410769804255",
+    "nutritionalInfo": {
+      "sucres": 1.2
+    }
+  },
+  {
+    "brand": "CHOUFFE",
+    "description": "Bière cherry sans alcool",
+    "ean": "5410769804118",
+    "nutritionalInfo": {
+      "sucres": 3.66
+    }
+  },
+  {
     "brand": "CORONA",
     "description": "Bière blonde sans alcool 0.0% bouteilles",
     "ean": "5410228292203",
     "nutritionalInfo": {
       "sucres": 0.7
+    }
+  },
+  {
+    "brand": "LA GOUDALE",
+    "description": "Bière aromatisée rubis sans alcool",
+    "ean": "3261570009436",
+    "nutritionalInfo": {
+      "sucres": null
+    }
+  },
+  {
+    "brand": "LICORNE",
+    "description": "Bière black sans alcool 0% bouteilles",
+    "ean": "3244850006059",
+    "nutritionalInfo": {
+      "sucres": null
+    }
+  },
+  {
+    "brand": "LIEFMANS",
+    "description": "Bière fruitée arôme pêche 0%",
+    "ean": "5411686702976",
+    "nutritionalInfo": {
+      "sucres": 1.7
+    }
+  },
+  {
+    "brand": "LIEFMANS",
+    "description": "Bière aux fruits 0,0% bouteille",
+    "ean": "5411686701597",
+    "nutritionalInfo": {
+      "sucres": null
+    }
+  },
+  {
+    "brand": "MARTENS",
+    "description": "Panaché boîte",
+    "ean": "5411616007669",
+    "nutritionalInfo": {
+      "sucres": null
+    }
+  },
+  {
+    "brand": "MARTENS",
+    "description": "Bière sans alcool",
+    "ean": "5411616001186",
+    "nutritionalInfo": {
+      "sucres": 2
+    }
+  },
+  {
+    "brand": "METEOR",
+    "description": "Bière IPA sans alcool 0.0% bouteilles",
+    "ean": "3156140738277",
+    "nutritionalInfo": {
+      "sucres": null
+    }
+  },
+  {
+    "brand": "MOULINS D'ASCQ",
+    "description": "Bière bio sans alcool",
+    "ean": "3760035362296",
+    "nutritionalInfo": {
+      "sucres": null
+    }
+  },
+  {
+    "brand": "STERLING",
+    "description": "Bière aromatisée citron 0% bouteilles",
+    "ean": "3596710533794",
+    "nutritionalInfo": {
+      "sucres": null
     }
   },
   {
@@ -504,99 +624,11 @@
     }
   },
   {
-    "brand": "MARTENS",
-    "description": "Panaché boîte",
-    "ean": "5411616007669",
-    "nutritionalInfo": {
-      "sucres": null
-    }
-  },
-  {
     "brand": "TRIPEL KARMELIET",
     "description": "0,0 bière triple belge sans alcool bouteille",
     "ean": "5410228339519",
     "nutritionalInfo": {
       "sucres": 2.4
-    }
-  },
-  {
-    "brand": "METEOR",
-    "description": "Bière IPA sans alcool 0.0% bouteilles",
-    "ean": "3156140738277",
-    "nutritionalInfo": {
-      "sucres": null
-    }
-  },
-  {
-    "brand": "STERLING",
-    "description": "Bière aromatisée citron 0% bouteilles",
-    "ean": "3596710533794",
-    "nutritionalInfo": {
-      "sucres": null
-    }
-  },
-  {
-    "brand": "CHOUFFE",
-    "description": "Bière cherry sans alcool",
-    "ean": "5410769804118",
-    "nutritionalInfo": {
-      "sucres": 3.66
-    }
-  },
-  {
-    "brand": "LIEFMANS",
-    "description": "Bière aux fruits 0,0% bouteille",
-    "ean": "5411686701597",
-    "nutritionalInfo": {
-      "sucres": null
-    }
-  },
-  {
-    "brand": "LA PARISIENNE",
-    "description": "Bière blonde sans alcool 0,0% bio bouteille",
-    "ean": "3760039241283",
-    "nutritionalInfo": {
-      "sucres": 6
-    }
-  },
-  {
-    "brand": "CELTA",
-    "description": "Bière brune sans alcool",
-    "ean": "3261570000624",
-    "nutritionalInfo": {
-      "sucres": 1.43
-    }
-  },
-  {
-    "brand": "MOULINS D'ASCQ",
-    "description": "Bière bio sans alcool",
-    "ean": "3760035362296",
-    "nutritionalInfo": {
-      "sucres": null
-    }
-  },
-  {
-    "brand": "MARTENS",
-    "description": "Bière sans alcool",
-    "ean": "5411616001186",
-    "nutritionalInfo": {
-      "sucres": 2
-    }
-  },
-  {
-    "brand": "LA GOUDALE",
-    "description": "Bière aromatisée rubis sans alcool",
-    "ean": "3261570009436",
-    "nutritionalInfo": {
-      "sucres": null
-    }
-  },
-  {
-    "brand": "LA CHOUFFE",
-    "description": "Bière blonde belge sans alcool pack bouteilles",
-    "ean": "5410769802138",
-    "nutritionalInfo": {
-      "sucres": 2.3
     }
   }
 ]
