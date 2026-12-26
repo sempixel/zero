@@ -440,19 +440,19 @@
     }
   },
   {
-    "brand": "ABBAYE DE LEFFE",
-    "description": "Bière Ruby sans alcool 0.0% aromatisée fruits rouge bouteilles",
-    "ean": "5410228281955",
-    "nutritionalInfo": {
-      "sucres": 5
-    }
-  },
-  {
     "brand": "CHOUFFE",
     "description": "Bière belge blonde sans alcool",
     "ean": "5410769804255",
     "nutritionalInfo": {
       "sucres": 1.2
+    }
+  },
+  {
+    "brand": "ABBAYE DE LEFFE",
+    "description": "Bière Ruby sans alcool 0.0% aromatisée fruits rouge bouteilles",
+    "ean": "5410228281955",
+    "nutritionalInfo": {
+      "sucres": 5
     }
   },
   {
